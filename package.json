@@ -1,0 +1,48 @@
+{
+  "name": "takimhane-tracking-system",
+  "version": "0.1.0",
+  "description": "Web-based tooling crib tracking system for machining operations",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/main.js",
+    "dev": "ts-node-dev --respawn --transpile-only src/main.ts",
+    "lint": "eslint \"src/**/*.{ts,tsx}\""
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "class-transformer": "^0.5.1",
+    "class-validator": "^0.14.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "exceljs": "^4.4.0",
+    "express": "^4.19.2",
+    "express-async-errors": "^3.1.1",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^1.4.5-lts.1",
+    "pg": "^8.11.5",
+    "reflect-metadata": "^0.1.13",
+    "socket.io": "^4.7.5",
+    "sqlite3": "^5.1.7",
+    "typeorm": "^0.3.20",
+    "bcryptjs": "^2.4.3"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
+    "@types/jsonwebtoken": "^9.0.6",
+    "@types/multer": "^1.4.11",
+    "@types/node": "^20.11.30",
+    "@types/socket.io": "^3.0.2",
+    "@typescript-eslint/eslint-plugin": "^7.2.0",
+    "@typescript-eslint/parser": "^7.2.0",
+    "eslint": "^8.57.0",
+    "eslint-config-prettier": "^9.1.0",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.4.5",
+    "@types/bcryptjs": "^2.4.6"
+  }
+}
